@@ -217,6 +217,17 @@ Why Choose Judiciary Gold?
 </div>
 
 </section>
+<footer className="bg-gray-900 text-gray-300 py-8 mt-20">
+  <div className="max-w-7xl mx-auto px-6 text-center">
+    <p className="text-sm">
+      © 2026 UI Mockup for recruitment assessment.
+    </p>
+    <p className="text-xs text-gray-400 mt-2">
+      This is an unofficial UI mockup created solely for a recruitment
+      assessment and is not affiliated with or endorsed by Judiciary Gold.
+    </p>
+  </div>
+</footer>
     </main>
   );
 }
